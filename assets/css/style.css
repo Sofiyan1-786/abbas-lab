@@ -1331,11 +1331,22 @@ h3 { font-size: clamp(1.3rem, 2vw, 1.65rem); line-height: 1.2; }
 .collab {
   display: flex;
   gap: 13px;
-  align-items: flex-start;
+  align-items: center;
   padding: 18px 18px;
   background: #fff;
   border: 1px solid var(--line);
   border-radius: 12px;
+}
+.collab__logo {
+  display: block;
+  width: 58px;
+  height: 50px;
+  flex: 0 0 auto;
+  object-fit: contain;
+  padding: 5px;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 8px;
 }
 .collab__flag {
   display: flex;
