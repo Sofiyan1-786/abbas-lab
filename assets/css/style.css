@@ -938,8 +938,9 @@ h3 { font-size: clamp(1.3rem, 2vw, 1.65rem); line-height: 1.2; }
   object-fit: cover;
   object-position: 50% 18%;
   margin-bottom: 12px;
-  border: 2px solid var(--ice-100);
-  box-shadow: 0 0 0 1px var(--line);
+  background: linear-gradient(160deg, #dff3ff 0%, #61ccff 55%, #00aaff 100%);
+  border: 2px solid #fff;
+  box-shadow: 0 0 0 1px rgba(0, 115, 171, 0.22);
 }
 .member-mini strong {
   display: block;
@@ -1497,8 +1498,9 @@ h3 { font-size: clamp(1.3rem, 2vw, 1.65rem); line-height: 1.2; }
   border-radius: 50%;
   object-fit: cover;
   object-position: 50% 18%;
-  border: 2px solid var(--ice-100);
-  box-shadow: 0 0 0 1px var(--line);
+  background: linear-gradient(160deg, #dff3ff 0%, #61ccff 55%, #00aaff 100%);
+  border: 2px solid #fff;
+  box-shadow: 0 0 0 1px rgba(0, 115, 171, 0.22);
 }
 .member-card__tag {
   padding: 4px 9px;
