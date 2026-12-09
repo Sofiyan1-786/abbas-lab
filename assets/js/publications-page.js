@@ -1,5 +1,5 @@
 /* =========================================================
-   Abbas Lab — publications page
+   Dr. Qamar’s Lab — publications page
    Renders and filters window.ABBAS_PUBLICATIONS
    ========================================================= */
 (function () {

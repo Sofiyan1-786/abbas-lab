@@ -1,4 +1,4 @@
-/* Publication data for Abbas Lab. Compiled from the PUT SIN record and Crossref/OpenAlex, December 2026. */
+/* Publication data for Dr. Qamar’s Lab. Compiled from the PUT SIN record and Crossref/OpenAlex, December 2026. */
 window.ABBAS_PUBLICATIONS = [
   {
     "title": "Solvent-controlled ion association and EDL stability in potassium acetate electrolytes for carbon-based supercapacitors",

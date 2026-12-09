@@ -1,4 +1,4 @@
-# Abbas Lab — Electrochemistry & Energy Storage
+# Dr. Qamar’s Lab — Electrochemistry & Energy Storage
 
 **Live site:** <https://sofiyan1-786.github.io/abbas-lab/>
 **Repository:** <https://github.com/Sofiyan1-786/abbas-lab>

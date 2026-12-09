@@ -1,5 +1,5 @@
 /* =========================================================
-   Abbas Lab — shared interactions
+   Dr. Qamar’s Lab — shared interactions
    ========================================================= */
 (function () {
   "use strict";
@@ -219,7 +219,7 @@
         return;
       }
 
-      const subject = encodeURIComponent(`[Abbas Lab] ${topic} — ${name}`);
+      const subject = encodeURIComponent(`[Dr. Qamar’s Lab] ${topic} — ${name}`);
       const body = encodeURIComponent(
         `Name: ${name}\nEmail: ${email}\nTopic: ${topic}\n\n${message}\n`
       );
