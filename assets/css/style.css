@@ -926,6 +926,21 @@ h3 { font-size: clamp(1.3rem, 2vw, 1.65rem); line-height: 1.2; }
   letter-spacing: 0.03em;
   margin-bottom: 12px;
 }
+.member-mini picture {
+  display: block;
+  flex: 0 0 auto;
+}
+.member-mini__photo {
+  display: block;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: 50% 18%;
+  margin-bottom: 12px;
+  border: 2px solid var(--ice-100);
+  box-shadow: 0 0 0 1px var(--line);
+}
 .member-mini strong {
   display: block;
   font-size: 12.5px;
@@ -933,7 +948,7 @@ h3 { font-size: clamp(1.3rem, 2vw, 1.65rem); line-height: 1.2; }
   line-height: 1.35;
   color: var(--navy-900);
 }
-.member-mini span {
+.member-mini__role {
   display: block;
   margin-top: 4px;
   font-size: 10px;
@@ -1471,6 +1486,20 @@ h3 { font-size: clamp(1.3rem, 2vw, 1.65rem); line-height: 1.2; }
   font-size: 18px;
   font-weight: 600;
 }
+.member-card__top picture {
+  display: block;
+  flex: 0 0 auto;
+}
+.member-card__photo {
+  display: block;
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: 50% 18%;
+  border: 2px solid var(--ice-100);
+  box-shadow: 0 0 0 1px var(--line);
+}
 .member-card__tag {
   padding: 4px 9px;
   border-radius: 999px;
@@ -1945,9 +1974,31 @@ h3 { font-size: clamp(1.3rem, 2vw, 1.65rem); line-height: 1.2; }
   .pub-feature__side { flex-direction: column; align-items: flex-start; }
   .pub-feature__metric { font-size: 52px; }
   .member-mini-grid { grid-template-columns: 1fr; }
-  .milestones { grid-template-columns: 1fr; gap: 24px; padding-left: 22px; }
-  .milestone { padding-top: 0; }
-  .milestone::before { left: -26px; top: 8px; }
+  .milestones {
+    display: block;
+    padding: 1px 0 0 42px;
+  }
+  .milestones::before {
+    display: block;
+    top: 16px;
+    bottom: 16px;
+    left: 14px;
+    right: auto;
+    width: 1px;
+    height: auto;
+    background: linear-gradient(to bottom, transparent, rgba(97, 204, 255, 0.42) 4%, rgba(97, 204, 255, 0.42) 96%, transparent);
+  }
+  .milestone {
+    padding: 0 0 34px;
+  }
+  .milestone:last-child { padding-bottom: 0; }
+  .milestone::before {
+    left: -32px;
+    top: 10px;
+  }
+  .milestone p {
+    max-width: 32ch;
+  }
   .footer-grid { grid-template-columns: 1fr; }
   .footer-brand { grid-column: auto; }
   .team-grid { grid-template-columns: 1fr; }
